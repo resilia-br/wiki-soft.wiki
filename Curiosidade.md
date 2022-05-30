@@ -1,7 +1,3 @@
-<p align="center">
-    <img src="https://github.com/resilia-br/wiki-soft/blob/main/assets/images/resilia_logo.png?raw=true" alt="Logo da Resilia" width="200px">
-</p>
-
 # Você é uma pessoa curiosa?
 O perfil curioso será cada vez mais procurado por empresas no geral. Esse mundo VUCA, mundo de transformações aceleradas, requer profissionais que tenham desejo de aprender, que sejam bons em fazer perguntas e que consigam dar conta dessas mudanças. 
 Ser curioso no mercado de trabalho é algo muito importante, pois:
