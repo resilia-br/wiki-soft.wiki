@@ -5,7 +5,7 @@
 # O que é Gestão de Tarefas?
 É muito frustrante fazer um planejamento e não conseguir cumprir. E um dos motivos para esse planejamento não ter dado certo pode ser a má gestão de tarefas. Você sabia para onde queria ir (tinha o planejamento), mas no percurso se perdeu em meio a tantas tarefas. A gestão de tarefas é uma forma de organizar e distribuir as atividades, otimizando ao máximo o que precisa ser feito.
 
-### Quais os benefícios de uma gestão de tarefas?
+## Quais os benefícios de uma gestão de tarefas?
 * Melhora a visualização das tarefas 
 * Possibilita a centralização das Informações
 * Permite a priorização de atividades
