@@ -1,5 +1,5 @@
 <p align="center">
-    <img src![](https://github.com/resilia-br/wiki-soft/blob/1cd4cf341403dcd5d4e8de61291e049cd97a177c/assets/images/resilia_logo.png) width="200px">
+    <img src="https://github.com/resilia-br/wiki-soft/blob/main/assets/images/resilia_logo.png?raw=true" alt="Logo da Resilia" width="200px">
 </p>
 
 # Wiki Soft Skills Resilia
