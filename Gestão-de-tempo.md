@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="https://github.com/resilia-br/wiki-soft/blob/main/assets/images/resilia_logo.png?raw=true" alt="Logo da Resilia" width="200px">
+</p>
+
 # Como está a sua Gestão do Tempo?
 Quando falamos em Gestão do tempo, estamos falando em planejar como o tempo será utilizado em nossa rotina, organizando nossas tarefas. 
 Mas fica uma pergunta:
