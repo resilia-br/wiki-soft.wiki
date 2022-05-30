@@ -2,10 +2,7 @@
     <img src="https://github.com/resilia-br/wiki-soft/blob/main/assets/images/resilia_logo.png?raw=true" alt="Logo da Resilia" width="200px">
 </p>
 
-# Gestão de tarefas
-Ferramentas de gestão de tarefas
-
-## O que é Gestão de Tarefas?
+# O que é Gestão de Tarefas?
 É muito frustrante fazer um planejamento e não conseguir cumprir. E um dos motivos para esse planejamento não ter dado certo pode ser a má gestão de tarefas. Você sabia para onde queria ir (tinha o planejamento), mas no percurso se perdeu em meio a tantas tarefas. A gestão de tarefas é uma forma de organizar e distribuir as atividades, otimizando ao máximo o que precisa ser feito.
 
 ### Quais os benefícios de uma gestão de tarefas?
